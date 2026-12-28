@@ -1,0 +1,19 @@
+name: Publicar
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Comprobar y empaquetar
+        run: bash empaquetar.sh "${GITHUB_REF_NAME}"
+      - name: Publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          awk -v v="${GITHUB_REF_NAME#v}" '$0 == "## " v {f=1; next} /^## / {f=0} f' CHANGELOG.md > notas.md
+          gh release create "$GITHUB_REF_NAME" dist/frontierscum-es.zip system.json --title "Frontier Scum ES $GITHUB_REF_NAME" --notes-file notas.md

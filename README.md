@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://github.com/ManuRomera"><img alt="Manu Romera · Digital RPG Design" src="https://raw.githubusercontent.com/ManuRomera/ManuRomera/main/badges/mr-firma.svg" height="28"></a>
   <a href="https://github.com/ManuRomera/FrontierScum-ES-/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/ManuRomera/FrontierScum-ES-?include_prereleases&style=for-the-badge&color=b5651d&label=release"></a>
-  <a href="https://foundryvtt.com"><img alt="Foundry VTT V11 – V13" src="https://img.shields.io/badge/Foundry%20VTT-V11%20%E2%80%93%20V13-57d8c8?style=for-the-badge"></a>
+  <a href="https://foundryvtt.com"><img alt="Foundry VTT V13" src="https://img.shields.io/badge/Foundry%20VTT-V13-57d8c8?style=for-the-badge"></a>
   <a href="https://github.com/ManuRomera/FrontierScum-ES-/releases"><img alt="Downloads" src="https://raw.githubusercontent.com/ManuRomera/ManuRomera/main/badges/descargas/FrontierScum-ES-.svg"></a>
   <img alt="Game system" src="https://img.shields.io/badge/type-game%20system-2b3245?style=for-the-badge">
   <a href="LICENSE.mit"><img alt="License" src="https://img.shields.io/badge/license-MIT-2b3245?style=for-the-badge"></a>
@@ -61,7 +61,7 @@ El objetivo de esta edición es que puedas crear personajes, gestionar equipo, l
 - **Diarios de reglas** generados automáticamente dentro de Foundry
 - **Generación aleatoria de personajes**
 - Localización en **castellano** e **inglés**
-- Compatibilidad declarada con **Foundry VTT v11–v13**
+- Para **Foundry VTT v13**
 
 ## Estado actual
 
@@ -78,7 +78,10 @@ En Foundry VTT:
 3. Pega esta URL de manifest:
 
 ```txt
-https://raw.githubusercontent.com/ManuRomera/FrontierScum-ES-/main/system.json
+https://github.com/ManuRomera/FrontierScum-ES-/releases/latest/download/system.json
+```
+
+> **¿Ya tenías la 0.1.0?** Foundry no te avisará de esta versión, porque aquella buscaba las actualizaciones en una dirección que ya no existe. Desinstala el sistema e instálalo de nuevo con la dirección de arriba; tus mundos no se borran, pero haz antes una copia de seguridad.
 
 ---
 

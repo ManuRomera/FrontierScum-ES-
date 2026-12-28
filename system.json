@@ -2,7 +2,7 @@
   "id": "frontierscum-es",
   "title": "Frontier Scum en Castellano",
   "description": "Sistema de Foundry VTT para Frontier Scum, adaptado al castellano.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "authors": [
     {
       "name": "Manu Romera de Rune & Bones",
@@ -67,10 +67,10 @@
     }
   ],
   "compatibility": {
-    "minimum": 11,
+    "minimum": 13,
     "verified": 13
   },
-  "manifest": "https://raw.githubusercontent.com/ManuRomera/FrontierScum-ES-/main/system.json",
-  "download": "https://raw.githubusercontent.com/ManuRomera/FrontierScum-ES-/main/frontierscum-es.zip",
+  "manifest": "https://github.com/ManuRomera/FrontierScum-ES-/releases/latest/download/system.json",
+  "download": "https://github.com/ManuRomera/FrontierScum-ES-/releases/download/v0.1.1/frontierscum-es.zip",
   "url": "https://github.com/ManuRomera/FrontierScum-ES-"
 }
